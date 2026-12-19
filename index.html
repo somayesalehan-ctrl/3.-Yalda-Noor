@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070d1c">
+<title>YALDA NOOR | قصهٔ شب یلدا</title>
+<link rel="icon" type="image/svg+xml" href="assets/yalda-noor-icon.svg">
+<link rel="apple-touch-icon" href="assets/yalda-noor-icon.svg">
+<link rel="stylesheet" href="css/style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#070d1c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="YALDA NOOR">
+</head>
+<body>
+<div class="ambient"></div>
+<header class="topbar">
+ <a class="brand" href="#" data-page="home"><span class="crown">♛</span><span><b>YALDA NOOR</b><small>قصه‌ها، نامه‌ها و روشنایی یلدا</small></span></a>
+ <nav class="main-nav">
+  <button class="nav active" data-page="home">⌂ <span>خانه</span></button>
+  <button class="nav" data-page="library">▤ <span>دانشنامه یلدا</span></button>
+  <button class="nav" data-page="competitions">🏆 <span>چالش یلدا</span></button>
+  <button class="nav" data-page="quizzes">◉ <span>آزمون‌ها</span></button>
+  <button class="nav" data-page="letters">✉ <span>پاکت نامه</span></button>
+  <button class="nav" data-page="comments">☏ <span>نظرات</span></button>
+  <button class="nav" data-page="leaderboard">▥ <span>حافظان آیین</span></button>
+ </nav>
+ <div class="top-actions"><button id="loginOpen" title="ورود / ثبت‌نام">♙ ورود</button><button title="اعلان‌ها">♧<i class="dot"></i></button><button title="تغییر زبان">◎</button><button id="themeBtn" title="حالت نمایش">☾</button></div>
+</header>
+<aside class="profile-rail">
+ <div class="avatar">𓀀</div><h3 id="userName">تاریخ‌پژوه</h3><span class="online">● آنلاین</span>
+ <div class="level">سطح <b id="level">۱</b></div>
+ <div class="xpbar"><i id="xpFill"></i></div><small id="xpText">۰ / ۱۰۰۰ XP</small>
+ <div class="mini-stats"><div><b id="points">۰</b><small>امتیاز</small></div><div><b id="badges">۰</b><small>نشان</small></div><div><b id="rank">—</b><small>رتبه</small></div></div>
+ <button class="rail-btn" data-page="profile">♙ پروفایل کاربری</button>
+ <button class="rail-btn" data-page="comments">✉ پیام‌ها و نظرات</button>
+ <button class="rail-btn" data-page="leaderboard">♟ دوستان و رتبه‌ها</button>
+ <div class="rail-note"><span>✦</span><p>بلندترین شب سال، فرصتی برای کنار هم بودن و زنده نگه‌داشتن قصه‌هاست.</p></div>
+</aside>
+<main class="main">
+<section class="page active" id="page-home">
+ <div id="homeBeforeYalda">
+ <div class="hero">
+  <div class="hero-copy"><span class="eyebrow">موزهٔ دیجیتال آیین‌های ایرانی</span><h1>یلدا؛ قصهٔ<br><em>بلندترین شب سال</em></h1><p>از آیین کهنِ شب چله تا دورهمی‌های امروز؛ ریشه‌ها، نمادها، قصه‌ها و رسم‌های یلدا را کشف کن.</p><button class="gold-btn" data-page="library">ورود به جهان یلدا <b>➜</b></button></div>
+  <div class="hero-art" aria-hidden="true">
+   <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+   <div class="hero-moon"></div><div class="hero-horizon"></div>
+   <div class="hero-pomegranate"><span>✦</span></div><div class="hero-watermelon"><span>✧</span></div>
+   <div class="hero-star star-a">✦</div><div class="hero-star star-b">✧</div><div class="hero-star star-c">✧</div>
+   <div class="hero-seal">Y<br><small>YALDA NOOR</small></div>
+   <span class="art-label">THE LONGEST NIGHT · THE WARMEST HEARTS</span>
+  </div>
+  <div class="clock-panel"><span>زمان محلی</span><strong id="clock">--:--:--</strong><small id="today"></small></div>
+  <div class="contest-panel"><span>🍉 چالش ویژه</span><b>دانشنامهٔ شب چله</b><div class="timer">آماده‌ی رقابت؟</div><button data-page="competitions">مشاهده مسابقه ←</button></div>
+ </div>
+ <section class="panel yalda-story"><div class="panel-head"><h3>🌙 یلدا از کجا آمده است؟</h3><button data-page="timeline">دیدن خط زمان ←</button></div><p>شب یلدا یا شب چله، در پایان پاییز و هم‌زمان با حوالی انقلاب زمستانی در نیم‌کرهٔ شمالی برگزار می‌شود؛ شبی که طول آن از شب‌های دیگر سال بیشتر است. از فردای آن، روزها به‌تدریج بلندتر می‌شوند. در فرهنگ ایرانی، این گذر طبیعی با دورهمی، روشنایی، خوراکی‌های نمادین، شعرخوانی و قصه‌گویی همراه شده است.</p><p>واژهٔ «یلدا» در زبان سریانی به معنای زایش و تولد دانسته می‌شود و در فارسی برای این جشن به کار رفته است. «شب چله» نیز به آغاز چلهٔ بزرگ زمستان اشاره دارد. دربارهٔ زمان دقیق پیدایش این آیین سند قطعی و یک‌دست در دست نیست؛ بنابراین بهتر است از پیشینه‌ای کهن و تدریجی سخن بگوییم، نه یک تاریخ ساختگی یا یک بنیان‌گذار مشخص.</p></section>
+ <div class="quick-grid">
+  <article class="quick green"><div class="q-icon">📚</div><h3>دانشنامهٔ یلدا</h3><p>ریشه‌ها، معنا و نمادهای شب چله</p><button data-page="library">ورود به دانشنامه <b>›</b></button></article>
+  <article class="quick red"><div class="q-icon">🏆</div><h3>چالش یلدایی</h3><p>دانشت را دربارهٔ آیین‌های یلدا بسنج</p><button data-page="competitions">شروع چالش <b>›</b></button></article>
+  <article class="quick blue"><div class="q-icon">🧠</div><h3>آزمون‌های کوتاه</h3><p>با پرسش‌های فرهنگی و ادبی تمرین کن</p><button data-page="quizzes">شروع آزمون <b>›</b></button></article>
+  <article class="quick purple"><div class="q-icon">🧭</div><h3>خط زمان یلدا</h3><p>از آیین‌های کهن تا جشن امروز</p><button data-page="timeline">سفر در زمان <b>›</b></button></article>
+ </div>
+ <div class="lower-grid">
+  <section class="panel news"><div class="panel-head"><h3>✦ روایت‌های شب چله</h3><button data-page="library">مشاهده همه</button></div><div class="news-item"><span class="news-pic">🏺</span><div><b>چرا شب یلدا بلندترین شب سال است؟</b><small>آشنایی با انقلاب زمستانی و آغاز بلندتر شدن روزها</small></div><span class="tag">نجوم و طبیعت</span></div><div class="news-item"><span class="news-pic">📜</span><div><b>چرا به یلدا، شب چله می‌گویند؟</b><small>نگاهی به چهل روز نخست زمستان در گاه‌شماری سنتی</small></div><span class="tag">شب چله</span></div><div class="news-item"><span class="news-pic">🌍</span><div><b>انار، هندوانه و آجیل چه معنایی دارند؟</b><small>نمادهای فراوانی، شادی و گرمای جمع خانوادگی</small></div><span class="tag">نمادهای یلدا</span></div></section>
+  <section class="panel comments-preview"><div class="panel-head"><h3>☏ تالار گفت‌وگو</h3><button data-page="comments">همه نظرات</button></div><div id="commentPreview" class="comment-preview"><b>گفت‌وگو را شروع کن!</b><p>درباره یک رویداد تاریخی پرسش یا دیدگاهت را بنویس.</p></div><div class="comment-compose"><input id="homeComment" placeholder="نظر خود را بنویس..."><button id="homeSend">➤</button></div></section>
+  <section class="promo"><div><span class="eyebrow">THE LONGEST NIGHT, THE WARMEST MEMORIES</span><h2>شب را با قصه روشن کن؛<br>مهربانی را به یادگار بگذار.</h2><button data-page="timeline">داستان یلدا را ببین ←</button></div><span class="promo-figure">⚔️</span></section>
+ </div>
+ <div class="certificate-strip"><span>🏅</span><div><b>نشان پاسدار آیین یلدا</b><small>پس از تکمیل چالش و کسب حدنصاب، نشان یادبود دریافت کن.</small></div><button data-page="competitions">وضعیت من</button></div>
+ </div>
+ <div id="homeYaldaAfter" class="yalda-after hidden">
+  <div class="celebration-sky"><div class="celebration-orbit">☾</div><div class="celebration-copy"><span class="eyebrow">YALDA NOOR · YALDA NIGHT</span><h1>شب یلدا مبارک؛<br><em>قصه‌ها به هم می‌رسند</em></h1><p>بلندترین شب سال بهانه‌ای‌ست برای نزدیک‌تر شدن دل‌ها. امشب، پاکت‌های انتظار باز می‌شوند و مهربانی از دل واژه‌ها بیرون می‌آید.</p><div class="celebration-actions"><button class="gold-btn" data-page="letters">✉ باز کردن نامه‌ها</button><button class="outline-btn" data-page="memories">دیدن خاطره‌ها</button></div></div><div class="celebration-stilllife"><div class="moon-glow"></div><div class="pomegranate">✺</div><div class="watermelon">◒</div><div class="floating-envelope">✉</div><span>THE NIGHT OF STORIES</span></div><div class="confetti confetti-one">✦　✧　✦　✧</div><div class="confetti confetti-two">✧　✦　✧</div></div>
+  <div class="reveal-banner"><div><span class="eyebrow">THE WAIT IS OVER</span><h2>پاکت‌های یلدایی آمادهٔ گشودن‌اند</h2><p>اگر دوستی برایت لینک نامه فرستاده، آن را باز کن؛ حالا پیامش را می‌توانی بخوانی.</p></div><button class="gold-btn" data-page="letters">رفتن به صندوق نامه‌ها ←</button></div>
+  <div class="after-grid"><article class="after-card"><b>🍉</b><h3>سفرهٔ خاطره‌ها</h3><p>به تالار گفت‌وگو برو و پیام یلدایی‌ات را با دیگران به اشتراک بگذار.</p><button data-page="comments">نوشتن پیام</button></article><article class="after-card"><b>📜</b><h3>قصهٔ امشب</h3><p>از رسم‌های خانوادگی و قصه‌هایی که نسل‌به‌نسل مانده‌اند بخوان.</p><button data-page="library">خواندن روایت‌ها</button></article><article class="after-card"><b>🏆</b><h3>چالش شب چله</h3><p>دانشت را در مسابقهٔ ده‌سؤالی یلدا محک بزن.</p><button data-page="competitions">شروع مسابقه</button></article></div>
+ </div>
+</section>
+
+<section class="page" id="page-library">
+ <div class="page-title"><span class="eyebrow">THE YALDA KNOWLEDGE ARCHIVE</span><h1>دانشنامهٔ <em>شب یلدا</em></h1><p>با ریشه‌ها، نمادها، خوراکی‌ها، شعرها و رسم‌های شب چله آشنا شو.</p></div>
+ <div class="filters"><input id="librarySearch" placeholder="جست‌وجوی موضوعی دربارهٔ یلدا..."><button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="iran">آیین‌ها</button><button class="filter" data-filter="world">نمادها</button></div>
+ <div class="library-grid" id="libraryGrid"></div>
+</section>
+
+<section class="page" id="page-competitions">
+ <div class="page-title"><span class="eyebrow">YALDA KNOWLEDGE CHALLENGE</span><h1>چالش <em>شب یلدا</em></h1><p>دانسته‌هایت دربارهٔ بلندترین شب سال را در یک رقابت دوستانه محک بزن.</p></div>
+ <div class="competition-layout"><article class="competition-card"><div class="competition-art">🍉<span>YALDA NIGHT CUP</span></div><div class="competition-info"><span class="tag gold-tag">مسابقه اصلی</span><h2>جام دانایی شب چله</h2><p>۱۰ پرسش دربارهٔ پیشینهٔ یلدا، انقلاب زمستانی، آیین‌ها، نمادها و ادبیات این جشن.</p><div class="meta"><span>◷ حدود ۸ دقیقه</span><span>✦ تا ۱۰۰ امتیاز</span><span>❖ ۱۰ پرسش</span></div><button class="gold-btn" id="startCompetition">شرکت در مسابقه ←</button></div></article>
+ <aside class="panel cert-panel"><div class="lock" id="certIcon">🔒</div><h3>گواهی افتخار یلدایی</h3><p id="certText">ابتدا باید مسابقه را کامل کنی و حداقل ۷۰٪ امتیاز بگیری.</p><button id="certificateBtn" disabled>هنوز قفل است</button><small>صدور فقط پس از تکمیل مسابقه و کسب حدنصاب</small></aside></div>
+ <div id="competitionArea" class="quiz-area hidden"></div>
+ <div id="competitionResult" class="result-box hidden"></div>
+</section>
+
+<section class="page" id="page-quizzes">
+ <div class="page-title"><span class="eyebrow">QUICK KNOWLEDGE TEST</span><h1>آزمون‌های <em>سریع</em></h1><p>تمرین کوتاه، یادگیری ماندگار؛ بدون فشار مسابقه.</p></div>
+ <div class="quiz-categories"><button class="quiz-category" data-quiz="iran">🍎 رسم‌ها و نمادها <b>۵ سؤال</b><small>خوراکی‌ها و آیین‌های یلدا</small></button><button class="quiz-category" data-quiz="world">🌙 ریشه و معنا <b>۵ سؤال</b><small>واژه‌ها و انقلاب زمستانی</small></button><button class="quiz-category" data-quiz="timeline">📜 شعر و روایت <b>۵ سؤال</b><small>ادبیات و رسم‌های خانوادگی</small></button></div>
+ <div id="quickQuiz" class="quiz-area hidden"></div>
+</section>
+
+
+<section class="page" id="page-letters">
+ <div class="page-title"><span class="eyebrow">A LITTLE LETTER FOR YALDA</span><h1>پاکت <em>نامهٔ یلدایی</em></h1><p>نامه‌ای برای کسی که دوستش داری بنویس؛ او آن را در شب یلدا باز خواهد کرد.</p></div>
+ <div class="letter-layout">
+  <section class="panel letter-compose">
+   <h2>✉ نامه‌ات را بساز</h2>
+   <label>نام فرستنده<input id="letterSender" maxlength="40" placeholder="نام تو"></label>
+   <label>نام گیرنده<input id="letterReceiver" maxlength="40" placeholder="برای چه کسی می‌نویسی؟"></label>
+   <label>عنوان نامه<input id="letterTitle" maxlength="70" placeholder="مثلاً یک آرزوی گرم برای تو"></label>
+   <label>متن نامه<textarea id="letterBody" maxlength="1800" placeholder="حرف‌هایی که دوست داری در شب یلدا به دوستت بگویی..."></textarea><small id="letterCount">۰ / ۱۸۰۰</small></label>
+   <h3>طرح پاکت را انتخاب کن</h3><div class="envelope-themes" id="envelopeThemes"></div>
+   <div class="letter-actions"><button class="gold-btn" id="letterPreview">پیش‌نمایش نامه</button><button class="gold-btn" id="makeLetterLink">ساخت لینک نامه ↗</button><button class="gold-btn" id="downloadLetter">دانلود نامه ⤓</button></div>
+   <p class="letter-note">با ساخت لینک، متن نامه داخل خود لینک قرار می‌گیرد. برای ارسال، لینک را کپی کن و برای دوستت بفرست.</p>
+   <div id="letterLinkResult" class="link-result hidden"></div>
+  </section>
+  <aside class="panel letter-side"><div class="letter-preview" id="letterPreviewCard"><div class="env-stamp">✦</div><small>یک نامهٔ یلدایی برای</small><h2>دوست عزیزم</h2><div class="preview-rule"></div><p>متن نامه‌ات اینجا نمایش داده می‌شود...</p><b>با مهر،</b><span>فرستنده</span></div><div class="unlock-note"><b>🔒 قفل تا شب یلدا</b><p>گیرنده تا زمان آغاز شب یلدا پیام قفل‌شده را می‌بیند و پس از آن می‌تواند نامه را باز کند.</p></div></aside>
+ </div>
+ <div id="incomingLetter" class="panel incoming-letter hidden"></div>
+</section>
+
+<div class="modal-backdrop hidden" id="loginModal">
+  <div class="panel login-box">
+    <button class="modal-close" id="loginClose">×</button>
+
+    <div class="login-icon">♛</div>
+    <span class="eyebrow">WELCOME TO YALDA NOOR</span>
+
+    <h2>به دنیای یلدا خوش آمدی!</h2>
+    <p>برای ورود به دنیای خاطره‌ها و جشن یلدا، پروفایلت را بساز.</p>
+
+    <label for="loginName">نام نمایشی</label>
+    <input id="loginName" maxlength="40"
+      autocomplete="nickname" placeholder="نام خودت را وارد کن">
+
+    <label for="loginPhone">شماره تلفن</label>
+    <input id="loginPhone" type="tel" maxlength="15"
+      autocomplete="tel" placeholder="شماره تلفن خودت را وارد کن">
+
+    <button class="gold-btn login-submit" id="loginSave">
+      ورود به YALDA NOOR ✨
+    </button>
+
+    <small>ورود فقط یک بار انجام می‌شود و اطلاعات پروفایلت روی همین دستگاه ذخیره خواهد شد.</small>
+  </div>
+</div>
+
+<section class="page" id="page-comments">
+ <div class="page-title"><span class="eyebrow">COMMUNITY DISCUSSION</span><h1>تالار <em>نظرات</em></h1><p>پرسش‌ها و خاطره‌های یلدایی‌ات را با احترام به اشتراک بگذار.</p></div>
+ <div class="panel discussion"><textarea id="commentInput" placeholder="کدام رسم یلدایی در خانواده شما خاص‌تر است؟"></textarea><div class="discussion-actions"><small>دیدگاهت را روشن، مستند و محترمانه بنویس.</small><button class="gold-btn" id="postComment">ارسال دیدگاه</button></div><div id="commentsList"></div></div>
+</section>
+
+<section class="page" id="page-leaderboard">
+ <div class="page-title"><span class="eyebrow">HALL OF DISCOVERY</span><h1>جدول <em>حافظان آیین</em></h1><p>امتیازها از آزمون‌ها و چالش‌های یلدایی به دست می‌آیند.</p></div>
+ <div class="panel ranking"><div class="rank-head"><span>#</span><span>کاربر</span><span>امتیاز</span><span>نشان</span></div><div id="rankRows"></div><p class="rank-empty-note">جدول از صفر شروع شده است؛ با ورود کاربران و کسب امتیاز، رتبه‌ها اینجا نمایش داده می‌شوند.</p></div>
+</section>
+
+<section class="page" id="page-timeline">
+ <div class="page-title"><span class="eyebrow">A JOURNEY THROUGH YALDA</span><h1>خط زمان <em>شب چله</em></h1><p>روایت شکل‌گیری و دگرگونی آیین یلدا در گذر زمان؛ همراه با توجه به نکته‌های تاریخی.</p></div>
+ <div class="timeline" id="timeline"></div>
+ <section class="panel" style="margin-top:18px"><h3 style="color:var(--gold)">📚 یادداشت و منابع</h3><p style="color:#b9c5d5;font-size:12px;line-height:2">پیشینهٔ دقیق و نخستین شکل آیین یلدا در منابع تاریخی به‌طور قطعی مشخص نیست؛ به همین دلیل خط زمان میان واقعیت نجومی، رسم‌های مردمی و رویدادهای ثبت‌شده تفاوت می‌گذارد. برای آشنایی بیشتر، مدخل رسمی یونسکو دربارهٔ <a href="https://ich.unesco.org/en/RL/yald-chella-01877" target="_blank" rel="noopener" style="color:#e8c46f">Yaldā/Chella</a> را ببین.</p></section>
+</section>
+
+<section class="page" id="page-profile">
+ <div class="page-title"><span class="eyebrow">YOUR YALDA JOURNEY</span><h1>پروفایل <em>یلدایی</em></h1></div>
+ <div class="panel profile-panel"><div class="avatar big" id="profileAvatar"><img src="assets/avatars/boy-navy.webp" alt="آواتار پروفایل"></div><div><h2 id="profileName">تاریخ‌پژوه</h2><p>مسیر شناخت تو از آیین شب یلدا در YALDA NOOR</p><label>نام نمایشی <input id="nameInput" placeholder="نام خود را وارد کن"></label><h3 class="avatar-title">انتخاب تصویر پروفایل</h3><div class="avatar-picker" id="avatarPicker"></div><button class="gold-btn" id="saveName">ذخیره پروفایل</button></div><div class="profile-numbers"><div><b id="profileXp">۰</b><small>XP</small></div><div><b id="profileGames">۰</b><small>مسابقه تکمیل‌شده</small></div></div></div>
+ <div class="panel"><h3>🏅 وضعیت گواهینامه</h3><p id="profileCert">هنوز چالش یلدایی تکمیل نشده است.</p></div>
+</section>
+</main>
+<script src="js/app.js"><script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script></script>
+</body></html>
